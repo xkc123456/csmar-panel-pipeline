@@ -49,6 +49,20 @@ csmar-panel-pipeline/
 
 ---
 
+## 运行结果预览
+
+Python 清洗脚本生成的核心变量预览：
+
+![Python 清洗输出预览](assets/01_python_cleaning_output.png)
+
+Stata 描述性统计、相关性分析与固定效应回归结果：
+
+![Stata 面板分析结果](assets/04_stata_results.png)
+
+更多流程截图及结果解读见[详细学习实践与排错复盘](docs/PRACTICE_LOG.md)。
+
+---
+
 ## 运行步骤
 
 ### 1. 环境准备
