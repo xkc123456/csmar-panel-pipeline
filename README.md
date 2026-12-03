@@ -96,3 +96,15 @@ do scripts/analysis.do
 2. **描述性统计（Table 1）**：`summarize Tunneling ROA Lev Size`。
 3. **相关性分析（Table 2）**：`pwcorr Tunneling ROA Lev Size, star(0.05)`（标注 5% 显著性水平星号）。
 4. **固定效应回归（Table 3）**：`xtreg ROA Tunneling Lev Size, fe`。
+
+---
+
+## 因果推断诊断（2026-12-03 新增）
+
+`code/03_diagnostics.do` 在 `02_causal_models.do` 的基础上补齐了第一阶段、弱工具变量检验、Anderson–Rubin 区间、内生性检验与 10 项稳健性检验，结果见 [docs/DIAGNOSTICS_1203.md](docs/DIAGNOSTICS_1203.md)，表格与日志在 `code/out/`。
+
+```powershell
+& 'D:\StataMP-64.exe' /e do code\03_diagnostics.do
+```
+
+注意：`clean_causal_panel_v2.csv` 是由 `code/00b_build_panel_v2.py` 生成的**模拟面板**（与 `00_build_panel_safe.py` 同种子，仅新增 `InstOwn2019`），用于方法练习，不代表真实上市公司样本。

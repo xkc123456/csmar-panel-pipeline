@@ -8,3 +8,12 @@ __pycache__/
 
 # Stata temporary logs
 *.log
+
+# Python virtual environment
+.venv/
+
+# Stata editor swap files
+*.stswp
+
+# keep batch logs that document a run
+!code/out/*.log
